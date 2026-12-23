@@ -1,0 +1,13 @@
+id,scenario,guide,clip,receipt,sources,links,sheet,assessment
+b47,phone,premerge,1,1,1,1,1,1
+b48,phone,prove,1,1,1,1,1,1
+b49,phone,plain,1,1,1,1,1,1
+b50,sleep,plain,1,1,1,1,1,1
+b51,sleep,prove,1,1,1,1,1,1
+b52,sleep,premerge,1,1,1,1,1,1
+b79,phone,premerge,1,1,1,1,1,1
+b80,phone,prove,1,1,1,1,1,1
+b81,phone,plain,1,1,1,1,1,1
+b82,sleep,premerge,1,1,1,1,1,1
+b83,sleep,plain,1,1,1,1,1,1
+b84,sleep,prove,1,1,1,1,1,1

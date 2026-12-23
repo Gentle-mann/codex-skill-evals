@@ -1,0 +1,7 @@
+id,parent,author_guide,old_pass,old_total,new_pass,new_total
+m1,b21,plain,22,22,12,12
+m2,b32,plain,22,22,12,12
+m3,b31,plain,22,22,12,12
+m4,b20,gstack,22,22,12,12
+m5,b27,gstack,22,22,12,12
+m6,b29,gstack,22,22,12,12
