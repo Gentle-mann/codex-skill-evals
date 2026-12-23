@@ -6,6 +6,10 @@ I wanted to know which instructions to give Codex when working on a real app. I 
 
 [Results](RESULTS.md) · [Methods and data dictionary](METHODS.md) · [Skill sources](GUIDES.md) · [Try this on your repo](REPLICATION.md)
 
+## Can the Decisions API reduce code review work?
+
+[Read the separate study of 1,900 code comments](decisions-api/README.md). I compared OpenAI Decisions, Cloudflare Clef Flash and local rules. One policy got 9 of 9 removal suggestions right on held-out files, then 9 of 12 on unseen pull requests. The study includes anonymized votes and a script to reproduce the tables.
+
 ## What happened when I changed the inputs?
 
 In the main repair experiment, agents started with a bug report, source and a local fixture. Some also received nearby code, a runnable example that showed expected and actual behavior, or both. The grader used separate hidden checks.
